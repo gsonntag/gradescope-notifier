@@ -4,6 +4,8 @@
       "due": "2026-11-30T23:59:00-08:00",
       "name": "Writing Assignment 1",
       "sent": [
+        6.0,
+        12.0,
         24.0,
         48.0,
         72.0,
@@ -15,6 +17,7 @@
       "due": "2026-12-03T17:00:00+00:00",
       "name": "Section Participation & Presentation",
       "sent": [
+        72.0,
         168.0
       ],
       "source": "canvas"
